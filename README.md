@@ -20,13 +20,21 @@ It provides a simple dashboard interface for managing finances and visualizing s
 ## 📂 Project Structure
 personal-finance-tracker/
 │── app.py # Main Flask application
+
 │── instance/
+
 │ └── finance.db # SQLite database
+
 │── static/
+
 │ └── style.css # Styling for frontend
+
 │── templates/
+
 │ ├── dashboard.html # Finance dashboard
+
 │ └── index.html # Homepage
+
 │── README.md # Project documentation
 
 ## 🚀 Getting Started
